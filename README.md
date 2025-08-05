@@ -6,7 +6,7 @@ It’s built with **HTML**, **CSS**, and **vanilla JavaScript**, focusing on use
 
 ## 🚀 Live Demo
 
-👉 [Check the Live App](https://mohamed-cloud595.github.io/age-calculator/)  
+👉 [Check the Live App](https://mohamed-cloud595.github.io/Age_Calculator/)  
 *(Try it yourself!)*
 
 ## ✨ Features
